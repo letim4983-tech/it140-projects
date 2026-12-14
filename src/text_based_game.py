@@ -1,5 +1,4 @@
 # Leticia Marquez
-# Add your full name in the comment above.
 # IT 140 Project Two
 # Cybersecurity Mission: Stop the Hacker
 
